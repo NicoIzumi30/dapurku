@@ -10,10 +10,6 @@ Membangun fondasi Flutter Android dengan GetX, Supabase Flutter 2.x, Publishable
 flutter --version
 dart --version
 flutter doctor -v
-git --version
-df -h / /home /tmp
-df -i / /home /tmp
-flutter devices
 ```
 
 Gunakan Flutter 3.x stable dan Dart 3.x yang kompatibel dengan dependencies. Pastikan Android toolchain dan perangkat tersedia. Karena build sebelumnya gagal dengan `No space left on device`, sisakan ruang kosong yang cukup (disarankan 10–20 GB) sebelum build.
