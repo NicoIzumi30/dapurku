@@ -1054,7 +1054,6 @@ Empat widget test ini tidak menggantikan minimal empat unit test model, validato
 ## 14. Verifikasi
 
 ```bash
-df -h / /home /tmp
 dart format lib test
 flutter analyze
 flutter test
