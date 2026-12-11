@@ -1011,7 +1011,6 @@ void main() {
 ## 14. Verifikasi
 
 ```bash
-df -h / /home /tmp
 flutter pub get
 dart format lib test
 flutter analyze
